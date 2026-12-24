@@ -101,9 +101,10 @@ at that commit. Nothing in the kit was built or run for this note.
   Rule 210, one-sided and two-sided.
 - **Centre word `001`.** `Rule30EtherThreeLeft.lean` in the kit states the open
   statement `Q001` and reports a search, which it says is not kernel-checked,
-  that every start of width at most 37 violates it by time 94. The kit's rows
-  for `Rule30CoupledGerms` and `Rule30ZeroBoundaryPeriodLanes` cite record
-  `R30-20261022-0cac94`.
+  that every start of width at most 37 violates it by time 94. The kit's
+  `Rule30ZeroBoundaryPeriodLanes`, which states the same kind of open statement
+  for every word of the form `0...01` and names `Q001` as the case of period 3,
+  cites record `R30-20261022-0cac94`.
 
 One correction to how this package should be read. `ProjectedW1Prefixes` in
 `lean/Claim3Wrapper.lean` is an over-count: it contains every west prefix that an
