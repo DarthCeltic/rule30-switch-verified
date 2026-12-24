@@ -1,0 +1,336 @@
+Claim3Wrapper.lean:300:31: warning: This simp argument is unused:
+  hw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [midWhites, Nat.sub_add_cancel hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:307:51: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:333:68: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:337:74: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:343:5: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:350:5: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Rule30Claim3.baseWhite_length' depends on axioms: [propext]
+'Rule30Claim3.midWhite_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.midWhites_length' depends on axioms: [propext]
+'Rule30Claim3.midWhites_free_length' depends on axioms: [propext]
+'Rule30Claim3.midWhites_restricted_length' depends on axioms: [propext]
+'Rule30Claim3.selectWhites_free_length' depends on axioms: [propext]
+'Rule30Claim3.selectWhites_restricted_length' depends on axioms: [propext]
+'Rule30Claim3.blockEntries_isolated_free_length' depends on axioms: [propext]
+'Rule30Claim3.blockEntries_isolated_restricted_length' depends on axioms: [propext]
+'Rule30Claim3.blockEntries_long_free_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.blockEntries_long_restricted_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.selectWhites_free_length' depends on axioms: [propext]
+'Rule30Claim3.selectWhites_restricted_length' depends on axioms: [propext]
+Claim3Wrapper.lean:397:74: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [countMode, List.countP_cons, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:419:32: warning: This simp argument is unused:
+  List.countP_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepEntries, countMode, List.countP_map, List.countP_eq_length_filter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:419:52: warning: This simp argument is unused:
+  List.countP_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepEntries, countMode, List.countP_append, List.countP_eq_length_filter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:433:24: warning: This simp argument is unused:
+  List.countP_eq_length_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:465:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim3Wrapper.lean:465:77: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim3Wrapper.lean:465:61: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:465:65: warning: Unused tactic linter: `ring_nf` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:465:73: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:465:77: warning: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:479:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim3Wrapper.lean:479:61: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:479:65: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:556:64: warning: This simp argument is unused:
+  List.length_flatMap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.sum_cons, List.length_map] at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:559:8: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Rule30Claim3.projectedEntries_length_eq_blockVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.projectedEntries_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.countMode_map_prefix' depends on axioms: [propext]
+'Rule30Claim3.countMode_stepEntries' depends on axioms: [propext]
+'Rule30Claim3.entries_length_eq_countMode' depends on axioms: [propext]
+'Rule30Claim3.blockVecQ_step_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.blockVecQ_step_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.processEntries_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.nfaEntries_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.tailWords_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.projectedEntries_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3Wrapper.lean:620:33: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [chop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:628:24: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [chop, List.getElem_take, List.getElem_drop, List.getElem_range, List.getElem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:625:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Claim3Wrapper.lean:625:52: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3Wrapper.lean:653:6: warning: `List.getLast?_eq_getLast` has been deprecated: Use `List.getLast?_eq_some_getLast` instead
+
+Hint: Replace the deprecated name:
+  List.getLast?_eq_s̲o̲m̲e̲_̲getLast
+'Rule30Claim3.chop_append' depends on axioms: [propext]
+'Rule30Claim3.chop_map_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.traceAt_add' depends on axioms: [propext, Quot.sound]
+'Rule30Claim3.traceAt_head' depends on axioms: [propext]
+'Rule30Claim3.traceAt_getLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actualTrace_add' depends on axioms: [propext, Quot.sound]
+'Rule30Claim3.actualTrace_chop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.center_chop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3Wrapper.lean:689:45: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:701:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Claim3Wrapper.lean:701:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Rule30Claim3.baseWhite_cons_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.midWhite_cons_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.canonical_eq_midWhite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.restWhites_map_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.candidates_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.mem_selectWhites_of_mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3Wrapper.lean:767:25: warning: This simp argument is unused:
+  List.head?_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [baseWhite, List.head?_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:767:47: warning: This simp argument is unused:
+  List.head?_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [baseWhite, List.head?_replicate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:785:38: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:789:39: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Claim3Wrapper.lean:808:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Claim3Wrapper.lean:793:34: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Rule30Claim3.baseWhite_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.midWhite_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.baseWhite_last' depends on axioms: [propext, Classical.choice]
+'Rule30Claim3.midWhite_last' depends on axioms: [propext, Classical.choice]
+'Rule30Claim3.mem_midWhites_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.mem_selectWhites_restricted_of_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.westWord_eq_traceAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.blockCenter_length' depends on axioms: [propext]
+'Rule30Claim3.blocksCenter_length' depends on axioms: [propext, Quot.sound]
+'Rule30Claim3.tailCenter_length_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.chop_first' depends on axioms: [propext]
+'Rule30Claim3.black_W1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.white_W1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.orbit_center_seam' depends on axioms: [propext]
+'Rule30Claim3.orbit_east_seam' depends on axioms: [propext]
+'Rule30Claim3.modeInv_free' does not depend on any axioms
+Claim3Wrapper.lean:986:8: warning: This simp argument is unused:
+  List.getElem_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [traceAt, blackSuffix, List.getElem_range, List.getElem_map, hieq, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:1004:33: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Claim3Wrapper.lean:1009:33: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Claim3Wrapper.lean:1032:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Claim3Wrapper.lean:1004:33: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [blockEntries]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:1009:33: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [blockEntries]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Rule30Claim3.block_white_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.blackSuffix_eq_traceAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actual_block_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3Wrapper.lean:1144:10: warning: This simp argument is unused:
+  CenterWord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:1154:10: warning: This simp argument is unused:
+  CenterWord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:1399:49: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [traceAt, List.getElem_range, List.getElem_map, List.getElem_replicate, hbit, hnext]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3Wrapper.lean:1416:10: warning: This simp argument is unused:
+  CenterWord
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Rule30Claim3.projected_card_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.projected_W1_prefix_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.centerList_succ' depends on axioms: [propext]
+'Rule30Claim3.centerList_length' depends on axioms: [propext]
+'Rule30Claim3.actualTrace_length' depends on axioms: [propext]
+'Rule30Claim3.existsDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.centerWord_bit' depends on axioms: [propext, Classical.choice]
+'Rule30Claim3.centerWord_append_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.centerWord_append_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.centerWord_head' depends on axioms: [propext]
+'Rule30Claim3.blocksTail_head_false' depends on axioms: [propext]
+'Rule30Claim3.blocksAt_of_centerWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.leadAt_of_centerWord' depends on axioms: [propext, Classical.choice]
+'Rule30Claim3.actualTrace_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actual_processEntries_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actual_nfaEntries_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.chainFrom_traceAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actual_tail_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.centerWord_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.blocksAt_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.leadAt_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.leadWord_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actual_mem_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actualTrace_mem_actualW1Prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.universal_W1_prefix_card_bound_base_339_250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.actualTrace_mem_finitePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.universal_W1_prefix_card_bound_finite_prefix_base_339_250' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rule30Claim3.tight_MbQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.projected_W1_prefix_card_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.universal_W1_prefix_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.universal_W1_prefix_card_bound_finite_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.filter_map_mode' depends on axioms: [propext]
+'Rule30Claim3.filter_map_mode_ne' depends on axioms: [propext]
+'Rule30Claim3.filter_map_prefix' depends on axioms: [propext]
+'Rule30Claim3.countMode_cons' depends on axioms: [propext]
+'Rule30Claim3.countMode_stepEntries_cons' depends on axioms: [propext]
+'Rule30Claim3.projectedEntries_length_eq_blockVecN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Claim3.selectWhites_map_false' depends on axioms: [propext, Classical.choice, Quot.sound]

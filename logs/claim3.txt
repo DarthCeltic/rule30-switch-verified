@@ -1,0 +1,16 @@
+PASS: exact E1-projection count == block-matrix count for all center prefixes L<=10
+PASS: random center prefixes up to L=40
+PASS: matrix rows == exact trajectory counts for 1<=w<=7, 1<=b<=6
+PASS: exact M v <= r^(w+b) v for 1<=w<200, 1<=b<40
+      worst tested ratio = 0.9946553254911371 at (w,b,comp) = (2, 1, 0)
+      exact worst = 38750000/38958219
+row*M at (3,1): (87, 224) vs r^4*V = (169.0475038848, 125.095152874752)
+PASS: tail bound T+1 <= 2 r^T for T<200 (general proof in Lean)
+PASS: exact (0001)^k W1-prefix counts = [1, 4, 13, 43, 142, 469, 1549, 5116]
+PASS: Pareto DP over complete blocks N<=80: 0001 attains max at N=4k
+log2(339/250)            = 0.4393571784742568461613257713606307611537773889268
+log2((3+sqrt13)/2)/4     = 0.43091974215416390740199724128679518504482883162899
+difference               = 0.0084374363200929387593285300738355761089485572978023
+lambda                   = 3.3027756377319946465596106337352479731256482869226
+lambda^(1/4)             = 1.3480927345787346168354397232854452484861279889298
+ALL CHECKS PASSED

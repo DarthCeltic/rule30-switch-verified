@@ -1,0 +1,30 @@
+PASS: all 32 simplified local-rule entries match Wolfram numbering
+rule  90: E1 transitions [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule 150: E1 transitions [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule 210: E1 transitions [(0, 0), (0, 1), (1, 0)]
+rule  30: E1 transitions [(0, 0), (0, 1), (1, 1)]
+
+terminal_black=0
+PASS: direct/model word sets and counts agree for w=1..12, all four rules
+
+terminal_black=1
+PASS: direct/model word sets and counts agree for w=1..12, all four rules
+PASS: interior 90/150=all words, 210=no-11, 30=monotone-01
+rule  90, w=2, interior: [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule  90, w=2, ending 1: [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule 150, w=2, interior: [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule 150, w=2, ending 1: [(0, 0), (0, 1), (1, 0), (1, 1)]
+rule 210, w=2, interior: [(0, 0), (0, 1), (1, 0)]
+rule 210, w=2, ending 1: [(0, 0), (0, 1), (1, 1)]
+rule  30, w=2, interior: [(0, 0), (0, 1), (1, 1)]
+rule  30, w=2, ending 1: [(0, 0), (0, 1), (1, 0)]
+COUNTEREXAMPLE: Rule 210, center 001 and W1=11 is realizable; W1=10 is not
+WITNESS: E1(0..2)=(1,0,0), E2(0..1)=(0,0); center seam is 0,0,1
+PASS: literal truth-table replay of the 001/W1=11 witness
+
+Asymptotic seam-word growth per white tick:
+90/150: 1.000000000000 bit/tick
+30:     0 bit/tick (polynomial w+1)
+210:    log2(phi) = 0.694241913631 bit/tick
+
+ALL CHECKS PASSED

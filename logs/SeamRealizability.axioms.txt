@@ -1,0 +1,31 @@
+'Rule30Seam.center_seam' depends on axioms: [propext]
+'Rule30Seam.east1_seam' depends on axioms: [propext]
+'Rule30Seam.east2_seam' does not depend on any axioms
+'Rule30Seam.west1_seam' depends on axioms: [propext]
+'Rule30Seam.left_extension' does not depend on any axioms
+'Rule30Seam.left_extension_choice' does not depend on any axioms
+'Rule30Seam.right_extension_iff' does not depend on any axioms
+'Rule30Seam.right_extension_choice' does not depend on any axioms
+'Rule30Seam.sequence_right_extension_iff' depends on axioms: [propext]
+'Rule30Seam.westColumn_seam' does not depend on any axioms
+'Rule30Seam.rogue_white_run_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_white_run_E1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_white_run_W_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_white_run_W_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_no_isolated_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_center_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_east1_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_east2_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_not_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.exists_infinite_seam_data_without_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.rogue_not_realizable_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.exists_forward_seam_data_without_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_center_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_east1_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_east2_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_not_realizable_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.exists_projected_seam_data_without_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_white_run_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Seam.gap_long_white_run_ratchet' does not depend on any axioms
+'Rule30Seam.gap_short_white_run_ratchet' does not depend on any axioms
+'Rule30Seam.gap_claim2' depends on axioms: [propext]

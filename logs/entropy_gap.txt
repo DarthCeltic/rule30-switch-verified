@@ -1,0 +1,16 @@
+PASS: exact prefix enumeration, extensions, shifts, and rational scale checks
+one-particle prefix count: n+1 (checked n=0..12)
+fiber-independent center joint count: 2^n*(n+1), not O((339/250)^n)
+fixed-pair joint count: 1, with an infinite survivor
+n+1 <= 2*(339/250)^n checked exactly through n=200
+n  log2(n+1)/n       fair mass (n+1)/2^n
+  1  1.000000000000  1.000000e+00
+  2  0.792481250361  7.500000e-01
+  4  0.580482023722  3.125000e-01
+  8  0.396240625180  3.515625e-02
+ 16  0.255466427578  2.593994e-04
+ 32  0.157637316230  7.683411e-09
+ 64  0.094099497079  3.523657e-18
+128  0.054775212933  3.790969e-37
+256  0.031271970895  2.219495e-75
+wrote entropy_gap_results.json

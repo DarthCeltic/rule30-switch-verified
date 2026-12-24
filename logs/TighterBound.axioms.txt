@@ -1,0 +1,50 @@
+TighterBound.lean:224:43: warning: This simp argument is unused:
+  MbQ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TighterBound.lean:224:48: warning: This simp argument is unused:
+  hb1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [MbQ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TighterBound.lean:224:54: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TighterBound.lean:326:35: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TighterBound.lean:358:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TighterBound.lean:358:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TighterBound.lean:358:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TighterBound.lean:358:38: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'TightBound.boundAT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.boundBT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.boundCT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.boundDT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.M1Q_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.MbQ_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.matrix_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.tight_lt_claimed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.MbQ_nonneg_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.mulVec_le_mulVec_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.product_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.tail_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.block_prod_nonneg_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightBound.uniform_block_tail_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]

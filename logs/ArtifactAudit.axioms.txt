@@ -1,0 +1,23 @@
+'Rule30ArtifactAudit.word01_one_block_enumeration' depends on axioms: [propext, Classical.choice]
+'Rule30ArtifactAudit.word011_one_block_enumeration' depends on axioms: [propext, Classical.choice]
+'Rule30ArtifactAudit.word01_black_phase_states' depends on axioms: [propext]
+'Rule30ArtifactAudit.word011_black_phase_states' depends on axioms: [propext]
+'Rule30ArtifactAudit.s2_vertices_partition' does not depend on any axioms
+'Rule30ArtifactAudit.s2_scc1_closed_and_strong' does not depend on any axioms
+'Rule30ArtifactAudit.s2_scc2_strong_and_exits' does not depend on any axioms
+'Rule30ArtifactAudit.s2_transients_lead_to_scc1' does not depend on any axioms
+'Rule30ArtifactAudit.s2_edge_list_lengths' does not depend on any axioms
+'Rule30ArtifactAudit.s1_scc_A_closed_and_strong' does not depend on any axioms
+'Rule30ArtifactAudit.s1_scc_B_strong_with_exits' does not depend on any axioms
+'Rule30ArtifactAudit.s1_scc_B_cycle_exits' does not depend on any axioms
+'Rule30ArtifactAudit.scc1_all_satisfy_cond' depends on axioms: [propext]
+'Rule30ArtifactAudit.pointwise_scc1_iff_counterexample' depends on axioms: [propext]
+'Rule30ArtifactAudit.condW1_iff_zero_on_s2' depends on axioms: [propext]
+'Rule30ArtifactAudit.scc2_condition_alternates' depends on axioms: [propext]
+'Rule30ArtifactAudit.scc2_temporal_triples' depends on axioms: [propext]
+'Rule30ArtifactAudit.scc2_forces_period6_words' does not depend on any axioms
+'Rule30ArtifactAudit.scc2_west_lift_block_states' depends on axioms: [propext]
+'Rule30ArtifactAudit.scc2_west_lift_center_local' does not depend on any axioms
+'Rule30ArtifactAudit.scc2_west_lift_rule30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30ArtifactAudit.actual_orbit_ring12_scc1' depends on axioms: [propext]
+'Rule30ArtifactAudit.patPair_fst_eq_wPat' does not depend on any axioms

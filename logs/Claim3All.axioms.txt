@@ -1,0 +1,95 @@
+'white_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'white_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'black_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'black_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3All.lean:109:50: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blockMatrix, initialVec, Matrix.mulVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3All.lean:116:55: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blockMatrix, hb1, initialVec, Matrix.mulVec]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'blockMatrix_apply_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'blockMatrix_apply_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3All.lean:146:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Claim3All.lean:147:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Claim3All.lean:146:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3All.lean:147:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim3All.lean:191:47: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'blockMatrix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mulVec_mono_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'blocks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ambiguous_product_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'one_le_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_cubed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'four_thirds_lt_qstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_fourth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_fifth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'qstar_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tight_white_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tight_white_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tight_black_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tight_black_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'black_center_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'white_center_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'east_turns_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'monotone_E1_of_white_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'monotone_W1_of_white_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W1_zero_of_black_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Claim3All.lean:503:41: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A0001, plusVec, Matrix.mulVec, rho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Claim3All.lean:509:42: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A0001, minusVec, Matrix.mulVec, sigma]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'rho_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sigma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'one_lt_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'abs_sigma_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A0001_eigen_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A0001_eigen_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'plusCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'minusCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'initial_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqrt13_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqrt13_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqrt13_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'three_lt_sqrt13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqrt13_lt_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqrt13_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

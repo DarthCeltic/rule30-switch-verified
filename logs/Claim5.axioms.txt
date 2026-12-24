@@ -1,0 +1,104 @@
+Claim5.lean:145:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Claim5.lean:156:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:156:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:156:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:178:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:183:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:186:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:187:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:178:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:178:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:183:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:183:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:186:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:186:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:187:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:187:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:203:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:208:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:211:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:212:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Claim5.lean:203:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:203:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:208:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:208:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:211:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:211:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:212:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Claim5.lean:212:31: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Rule30S2.eventually_scc1_of_not_permanent_scc2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30S2.westTrace_correct' depends on axioms: [propext]
+'Rule30S2.black_zero_next_forces_w1' depends on axioms: [propext]
+'Rule30S2.trace_values' does not depend on any axioms
+'Rule30S2.fixed_block_condition_does_not_characterize_SCC1' depends on axioms: [propext]
+'Rule30S2.scc1_closed' depends on axioms: [propext, Classical.choice]
+'Rule30S2.outside_scc2_leads_to_scc1' depends on axioms: [propext, Classical.choice]
+'Rule30S2.projected_path_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30S2.step_from_A' depends on axioms: [propext, Classical.choice]
+'Rule30S2.step_from_B' depends on axioms: [propext, Classical.choice]
+'Rule30S2.alternates_from_A' depends on axioms: [propext, Classical.choice]
+'Rule30S2.alternates_from_B' depends on axioms: [propext, Classical.choice]
+'Rule30S2.pattern_from_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30S2.pattern_from_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30S2.observed_scc1_w0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30S2.eventually_scc1_iff_eventually_w0' depends on axioms: [propext, Classical.choice, Quot.sound]

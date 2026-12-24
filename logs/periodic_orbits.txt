@@ -1,0 +1,7 @@
+PASS: direct Rule 30 truth table and bit-plane update
+PASS: integer two-sided local equations for t,i in [-30,30]
+PASS: row cycles (996, 1086, 3651) and (1992, 2172, 3207)
+PASS: center=(001)^infinity in both spatial phases
+PASS: west self-loops 0011111 and 0111110 occur in GENERALIZATION.json
+PASS: alternating nonzero fixed row has center=1 and W1=0 forever
+Scope: these are periodic-background examples, not the single-black-cell Q1 orbit.

@@ -1,0 +1,12 @@
+'SeamAudit.E1_le_succ_of_white' does not depend on any axioms
+'SeamAudit.E1_mono_on_white_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.white_run_W1_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.claim2_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.exists_cand_of_chainOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.chainOk_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.chainOk_finset_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.compatible_W1_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.W1_eq_E1_of_white_white' depends on axioms: [propext]
+'SeamAudit.not_W1_eq_E1_of_white_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamAudit.true_le_false_false' does not depend on any axioms
+'SeamAudit.chainOk_of_white_run' depends on axioms: [propext, Classical.choice, Quot.sound]

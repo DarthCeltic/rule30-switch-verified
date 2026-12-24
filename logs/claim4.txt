@@ -1,0 +1,42 @@
+ECA rule numbers verified: {30: 30, 90: 90, 150: 150, 210: 210}
+
+White-centre W1 law: c'=f(W1,0,E1) => W1 = c' XOR E1 (all four rules).
+  rule  30: E1' = f(0,E1,E2): {(False, False): False, (False, True): True, (True, False): True, (True, True): True}
+  rule  90: E1' = f(0,E1,E2): {(False, False): False, (False, True): True, (True, False): False, (True, True): True}
+  rule 150: E1' = f(0,E1,E2): {(False, False): False, (False, True): True, (True, False): True, (True, True): False}
+  rule 210: E1' = f(0,E1,E2): {(False, False): False, (False, True): True, (True, False): False, (True, True): False}
+
+Local free-E2 upper bounds vs actual two-sided cone counts:
+w | R90/150 actual | R30 local=actual | R210 local Fib(w+2) | R210 actual | formula
+ 1 |     2/    2    |   2              |    2               |    2        |    2
+ 2 |     4/    4    |   3              |    3               |    3        |    3
+ 3 |     8/    8    |   4              |    5               |    5        |    5
+ 4 |    16/   16    |   5              |    8               |    7        |    7
+ 5 |    32/   32    |   6              |   13               |   11        |   11
+ 6 |    64/   64    |   7              |   21               |   15        |   15
+ 7 |   128/  128    |   8              |   34               |   23        |   23
+ 8 |   256/  256    |   9              |   55               |   31        |   31
+ 9 |   512/  512    |  10              |   89               |   47        |   47
+10 |  1024/ 1024    |  11              |  144               |   63        |   63
+11 |  2048/ 2048    |  12              |  233               |   95        |   95
+12 |  4096/ 4096    |  13              |  377               |  127        |  127
+Rule-210 actual counts match 2^{m+1}-1 (even w=2m) / 3*2^m-1 (odd w=2m+1) through w=18.
+
+Counterexample to 'W1 itself has no 11' for Rule 210:
+  centre 0001, W1=011, E1=010, E2(0)=1 passes every local seam equation.
+Counterexample to tightness of local Fibonacci count for Rule 210:
+  w=4, centre 00001, W1=1000 (E1=1001) has no adjacent E1 ones but is NOT realizable.
+  actual R210 W1 words for w=4: ['0000', '0001', '0011', '0100', '0101', '1001', '1011']
+  Actual Rule210 finite-cone witness for W1=011: centres (0, 0, 0, 1) W1 (0, 1, 1)
+
+Rule 90 and 150: every W1 word occurs for every centre word (exhaustive N<=3; Lean proves general permutivity).
+
+Asymptotic rates (bits per white-run tick):
+  local Rule210 Fibonacci upper bound: log2(phi) = 0.694242
+  observed actual Rule210 finite-cone counts: 1/2 = 0.500000
+  Rule30 local/actual white-run count (w+1): -> 0
+  claimed Rule30 2-state entropy: log2(339/250) = 0.439357
+Both 0.5 and log2(phi) exceed log2(339/250) (~0.4394), so Claim 4's qualitative
+comparison is not overturned, but the Fibonacci description is not tight for full Rule210 orbits.
+
+ALL CLAIM-4 FINITE CHECKS PASSED.

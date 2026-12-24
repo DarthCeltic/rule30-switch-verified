@@ -1,0 +1,10 @@
+word_results 01 PASS
+word_results 011 PASS
+q001 S1/S2 graphs PASS (valid counts 128 1024 )
+q001_s1_two_window_graph summary PASS; all SCCs: [['0011', '0111'], ['0110', '1101']]
+q001_s2_graph summary PASS; all SCCs: [['0011000', '0011111', '0111001', '0111110'], ['0110011', '1101001'], ['1101000'], ['1101111']]
+S2 sweep, S1 16..24, R24 triangles PASS
+sha256 GENERALIZATION.json 76017aa8d11c14623c1c0010a405d062cc36f6535f77879c3bed4e9ce74e3e21
+sha256 GENERALIZATION.md 8aa1252e1fae1fbf717c940a44e1974cdd9410f31bcc27b71012cdf0ff37b639
+MD tables PASS (24 word rows + 9 extremal rows)
+ALL ARTIFACT NUMERICS REPRODUCED in 6.01s

@@ -1,0 +1,46 @@
+'Rule30Audit.ruleNumber_f30' does not depend on any axioms
+'Rule30Audit.ruleNumber_f90' does not depend on any axioms
+'Rule30Audit.ruleNumber_f150' does not depend on any axioms
+'Rule30Audit.ruleNumber_f210' does not depend on any axioms
+'Rule30Audit.f90_left' does not depend on any axioms
+'Rule30Audit.f90_right' does not depend on any axioms
+'Rule30Audit.f150_left' does not depend on any axioms
+'Rule30Audit.f150_right' does not depend on any axioms
+'Rule30Audit.f30_left' does not depend on any axioms
+'Rule30Audit.f210_left' does not depend on any axioms
+'Rule30Audit.f30_not_right' does not depend on any axioms
+'Rule30Audit.f210_not_right' does not depend on any axioms
+'Rule30Audit.f210_formula' does not depend on any axioms
+'Rule30Audit.f30_white_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f90_white_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f150_white_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_white_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f30_white_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f90_white_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f150_white_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_white_w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f30_white_e1' does not depend on any axioms
+'Rule30Audit.f90_white_e1' does not depend on any axioms
+'Rule30Audit.f150_white_e1' does not depend on any axioms
+'Rule30Audit.f210_white_e1' does not depend on any axioms
+'Rule30Audit.f30_white_e1_mono' does not depend on any axioms
+'Rule30Audit.f210_white_e1_no11' depends on axioms: [propext]
+'Rule30Audit.rule30_e1_step' depends on axioms: [propext]
+'Rule30Audit.rule30_e1_mono_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule30_white_w1_nonfinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule30_white_w1_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule30_white_w1_final_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule30_white_run_ratchet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_white_w1_nonfinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_white_w1_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_white_w1_final_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule210_e1_no11_step' depends on axioms: [propext]
+'Rule30Audit.f210_false_false' does not depend on any axioms
+'Rule30Audit.f210_false_true' does not depend on any axioms
+'Rule30Audit.f210_true_false' does not depend on any axioms
+'Rule30Audit.f210_true_true' does not depend on any axioms
+'Rule30Audit.rule210_unextendable_1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.rule210_e1_no11_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rule30Audit.f210_local_w1_011_adjacent_ones' does not depend on any axioms
+'Rule30Audit.f30_not_e1_no11' does not depend on any axioms
+'Rule30Audit.f210_not_e1_monotone' does not depend on any axioms

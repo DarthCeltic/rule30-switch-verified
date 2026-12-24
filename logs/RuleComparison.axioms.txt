@@ -1,0 +1,18 @@
+'RuleComparison.rule90_truth_table' depends on axioms: [propext, Classical.choice]
+'RuleComparison.rule150_truth_table' depends on axioms: [propext, Classical.choice]
+'RuleComparison.rule210_truth_table' depends on axioms: [propext, Classical.choice]
+'RuleComparison.rule30_truth_table' depends on axioms: [propext, Classical.choice]
+'RuleComparison.white_center_equations' does not depend on any axioms
+'RuleComparison.white_center_determines_west' does not depend on any axioms
+'RuleComparison.white_east_equations' does not depend on any axioms
+'RuleComparison.rules90_150_all_east_transitions' does not depend on any axioms
+'RuleComparison.rule210_east_transition' does not depend on any axioms
+'RuleComparison.rule30_east_transition' does not depend on any axioms
+'RuleComparison.rule210_ending_11_realizable' does not depend on any axioms
+'RuleComparison.rule210_ending_10_not_realizable' does not depend on any axioms
+'RuleComparison.rule210_length2_ending_words' does not depend on any axioms
+'RuleComparison.rule210_length2_interior_words' does not depend on any axioms
+'RuleComparison.rule90_150_right_extension' does not depend on any axioms
+'RuleComparison.all_rules_left_extension' does not depend on any axioms
+'RuleComparison.rule210_gap_three_boolean' does not depend on any axioms
+'RuleComparison.rule210_gap_three_trace' does not depend on any axioms

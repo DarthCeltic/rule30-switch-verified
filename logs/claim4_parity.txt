@@ -1,0 +1,22 @@
+terminal_black=0
+  w=1: full 90/150/30=seam; Rule210 full=2, Fibonacci-seam=2, parity formula=2
+  w=2: full 90/150/30=seam; Rule210 full=3, Fibonacci-seam=3, parity formula=3
+  w=3: full 90/150/30=seam; Rule210 full=5, Fibonacci-seam=5, parity formula=5
+  w=4: full 90/150/30=seam; Rule210 full=7, Fibonacci-seam=8, parity formula=7
+  w=5: full 90/150/30=seam; Rule210 full=11, Fibonacci-seam=13, parity formula=11
+  w=6: full 90/150/30=seam; Rule210 full=15, Fibonacci-seam=21, parity formula=15
+  w=7: full 90/150/30=seam; Rule210 full=23, Fibonacci-seam=34, parity formula=23
+  w=8: full 90/150/30=seam; Rule210 full=31, Fibonacci-seam=55, parity formula=31
+terminal_black=1
+  w=1: full 90/150/30=seam; Rule210 full=2, Fibonacci-seam=2, parity formula=2
+  w=2: full 90/150/30=seam; Rule210 full=3, Fibonacci-seam=3, parity formula=3
+  w=3: full 90/150/30=seam; Rule210 full=5, Fibonacci-seam=5, parity formula=5
+  w=4: full 90/150/30=seam; Rule210 full=7, Fibonacci-seam=8, parity formula=7
+  w=5: full 90/150/30=seam; Rule210 full=11, Fibonacci-seam=13, parity formula=11
+  w=6: full 90/150/30=seam; Rule210 full=15, Fibonacci-seam=21, parity formula=15
+  w=7: full 90/150/30=seam; Rule210 full=23, Fibonacci-seam=34, parity formula=23
+  w=8: full 90/150/30=seam; Rule210 full=31, Fibonacci-seam=55, parity formula=31
+PASS: Rule210 interior w=4 excludes seam-only W1=1001 in all 512 full cones
+PASS: Rule210 full sets equal the exact parity-family formula for w=1..8
+PASS: Rules 90, 150, 30 full sets equal their seam sets for w=1..8
+ALL COMPLETE-CONE CHECKS PASSED

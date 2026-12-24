@@ -1,0 +1,3 @@
+'Rule30Audit.claim2_local' does not depend on any axioms
+'Rule30Audit.claim2_seam' does not depend on any axioms
+'Rule30Audit.claim2_tB' depends on axioms: [propext]

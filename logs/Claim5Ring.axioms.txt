@@ -1,0 +1,3 @@
+'Rule30Ring12.cycle_996' depends on axioms: [propext, Classical.choice]
+'Rule30Ring12.center_and_west_trace' depends on axioms: [propext, Classical.choice]
+'Rule30Ring12.scc1_self_loop_realized' depends on axioms: [propext, Classical.choice]

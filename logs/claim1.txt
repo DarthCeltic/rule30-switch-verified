@@ -1,0 +1,9 @@
+w=1: exactly 2 = w+1 strings: 0 1
+w=2: exactly 3 = w+1 strings: 00 01 10
+w=3: exactly 4 = w+1 strings: 000 001 010 110
+w=4: exactly 5 = w+1 strings: 0000 0001 0010 0110 1110
+w=5: exactly 6 = w+1 strings: 00000 00001 00010 00110 01110 11110
+w=6: exactly 7 = w+1 strings: 000000 000001 000010 000110 001110 011110 111110
+w=7: exactly 8 = w+1 strings: 0000000 0000001 0000010 0000110 0001110 0011110 0111110 1111110
+w=8: exactly 9 = w+1 strings: 00000000 00000001 00000010 00000110 00001110 00011110 00111110 01111110 11111110
+PASS: exhaustive seam enumeration w=1..8; constraint enumeration w=1..16

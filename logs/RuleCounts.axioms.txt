@@ -1,0 +1,17 @@
+'RuleComparison.Rall_rule90' does not depend on any axioms
+'RuleComparison.Rall_rule150' does not depend on any axioms
+'RuleComparison.R210_rule210' does not depend on any axioms
+'RuleComparison.R30_rule30' does not depend on any axioms
+'RuleComparison.mem_pathsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleComparison.nodup_cons_map' depends on axioms: [propext, Quot.sound]
+'RuleComparison.disjoint_cons_false_true' depends on axioms: [propext, Quot.sound]
+'RuleComparison.nodup_pathsFrom' depends on axioms: [propext, Quot.sound]
+'RuleComparison.flipHead_flipHead' depends on axioms: [propext]
+'RuleComparison.flipLast_flipLast' depends on axioms: [propext]
+'RuleComparison.flipLast_injective' depends on axioms: [propext]
+'RuleComparison.nodup_interiorWords' depends on axioms: [propext, Quot.sound]
+'RuleComparison.nodup_endingWords' depends on axioms: [propext, Quot.sound]
+'RuleComparison.length_endingWords' depends on axioms: [propext]
+'RuleComparison.all_transition_seam_word_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleComparison.rule210_seam_word_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RuleComparison.rule30_seam_word_counts' depends on axioms: [propext]

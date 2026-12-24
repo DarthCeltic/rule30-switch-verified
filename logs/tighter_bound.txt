@@ -1,0 +1,2 @@
+PASS: M_(w,b) [50,37] <= (88/65)^(w+b) [50,37] for w<200,b<40
+general all-w,b induction certificate: results/lean/TighterBound.lean

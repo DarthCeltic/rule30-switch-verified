@@ -1,0 +1,59 @@
+{
+  "s1": {
+    "valid_cones": 16,
+    "states": [
+      "0011",
+      "0110",
+      "0111",
+      "1101"
+    ]
+  },
+  "s2": {
+    "valid_cones": 128,
+    "states": [
+      "0011000",
+      "0011111",
+      "0110011",
+      "0111001",
+      "0111110",
+      "1101000",
+      "1101001",
+      "1101111"
+    ]
+  },
+  "s1_graph": {
+    "valid_paired_cones": 128,
+    "edge_count": 8,
+    "cyclic_sccs": [
+      [
+        "0011",
+        "0111"
+      ],
+      [
+        "0110",
+        "1101"
+      ]
+    ]
+  },
+  "s2_graph": {
+    "valid_paired_cones": 1024,
+    "edge_count": 14,
+    "cyclic_sccs": [
+      [
+        "0011000",
+        "0011111",
+        "0111001",
+        "0111110"
+      ],
+      [
+        "0110011",
+        "1101001"
+      ]
+    ]
+  },
+  "SCC2_period": "011101",
+  "sink_detector_extra_state": "0110011",
+  "word_tables": "matched",
+  "internal_checks": 39,
+  "output": "/workspace/nucleus/work/projects/p-b13dc93b832c4df684a97ee51242c8e5/repo/results/generalization_crosscheck.json"
+}

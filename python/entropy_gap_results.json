@@ -1,0 +1,186 @@
+{
+  "claimed_scale": {
+    "all_n_plus_one_at_most_2_base_pow_n": true,
+    "base": "339/250",
+    "max_n": 200,
+    "maximum_tested_ratio": "62500/38307",
+    "maximum_tested_ratio_float": 1.6315555903620749,
+    "maximum_tested_ratio_n": 2
+  },
+  "entropy_and_fair_mass": [
+    {
+      "fair_projection_mass_exact": "1",
+      "fair_projection_mass_float": 1.0,
+      "n": 1,
+      "one_particle_prefixes": 2,
+      "prefix_entropy_bits_per_coordinate": 1.0,
+      "singleton_fair_projection_mass_float": 0.5
+    },
+    {
+      "fair_projection_mass_exact": "3/4",
+      "fair_projection_mass_float": 0.75,
+      "n": 2,
+      "one_particle_prefixes": 3,
+      "prefix_entropy_bits_per_coordinate": 0.792481250360578,
+      "singleton_fair_projection_mass_float": 0.25
+    },
+    {
+      "fair_projection_mass_exact": "5/16",
+      "fair_projection_mass_float": 0.3125,
+      "n": 4,
+      "one_particle_prefixes": 5,
+      "prefix_entropy_bits_per_coordinate": 0.5804820237218405,
+      "singleton_fair_projection_mass_float": 0.0625
+    },
+    {
+      "fair_projection_mass_exact": "9/256",
+      "fair_projection_mass_float": 0.03515625,
+      "n": 8,
+      "one_particle_prefixes": 9,
+      "prefix_entropy_bits_per_coordinate": 0.396240625180289,
+      "singleton_fair_projection_mass_float": 0.00390625
+    },
+    {
+      "fair_projection_mass_exact": "17/65536",
+      "fair_projection_mass_float": 0.0002593994140625,
+      "n": 16,
+      "one_particle_prefixes": 17,
+      "prefix_entropy_bits_per_coordinate": 0.2554664275781462,
+      "singleton_fair_projection_mass_float": 1.52587890625e-05
+    },
+    {
+      "fair_projection_mass_exact": "33/4294967296",
+      "fair_projection_mass_float": 7.683411240577698e-09,
+      "n": 32,
+      "one_particle_prefixes": 33,
+      "prefix_entropy_bits_per_coordinate": 0.15763731622995167,
+      "singleton_fair_projection_mass_float": 2.3283064365386963e-10
+    },
+    {
+      "fair_projection_mass_exact": "65/18446744073709551616",
+      "fair_projection_mass_float": 3.5236570605778894e-18,
+      "n": 64,
+      "one_particle_prefixes": 65,
+      "prefix_entropy_bits_per_coordinate": 0.0940994970785696,
+      "singleton_fair_projection_mass_float": 5.421010862427522e-20
+    },
+    {
+      "fair_projection_mass_exact": "129/340282366920938463463374607431768211456",
+      "fair_projection_mass_float": 3.790969281401877e-37,
+      "n": 128,
+      "one_particle_prefixes": 129,
+      "prefix_entropy_bits_per_coordinate": 0.05477521293299417,
+      "singleton_fair_projection_mass_float": 2.938735877055719e-39
+    },
+    {
+      "fair_projection_mass_exact": "257/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+      "fair_projection_mass_float": 2.2194953186592723e-75,
+      "n": 256,
+      "one_particle_prefixes": 257,
+      "prefix_entropy_bits_per_coordinate": 0.03127197089528859,
+      "singleton_fair_projection_mass_float": 8.636168555094445e-78
+    }
+  ],
+  "exact_enumeration": {
+    "all_exact": true,
+    "max_n": 12,
+    "rows": [
+      {
+        "all_binary_words": 1,
+        "fiberwise_independent_center_joint_prefixes": 1,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 0,
+        "one_particle_prefixes": 1
+      },
+      {
+        "all_binary_words": 2,
+        "fiberwise_independent_center_joint_prefixes": 4,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 1,
+        "one_particle_prefixes": 2
+      },
+      {
+        "all_binary_words": 4,
+        "fiberwise_independent_center_joint_prefixes": 12,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 2,
+        "one_particle_prefixes": 3
+      },
+      {
+        "all_binary_words": 8,
+        "fiberwise_independent_center_joint_prefixes": 32,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 3,
+        "one_particle_prefixes": 4
+      },
+      {
+        "all_binary_words": 16,
+        "fiberwise_independent_center_joint_prefixes": 80,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 4,
+        "one_particle_prefixes": 5
+      },
+      {
+        "all_binary_words": 32,
+        "fiberwise_independent_center_joint_prefixes": 192,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 5,
+        "one_particle_prefixes": 6
+      },
+      {
+        "all_binary_words": 64,
+        "fiberwise_independent_center_joint_prefixes": 448,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 6,
+        "one_particle_prefixes": 7
+      },
+      {
+        "all_binary_words": 128,
+        "fiberwise_independent_center_joint_prefixes": 1024,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 7,
+        "one_particle_prefixes": 8
+      },
+      {
+        "all_binary_words": 256,
+        "fiberwise_independent_center_joint_prefixes": 2304,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 8,
+        "one_particle_prefixes": 9
+      },
+      {
+        "all_binary_words": 512,
+        "fiberwise_independent_center_joint_prefixes": 5120,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 9,
+        "one_particle_prefixes": 10
+      },
+      {
+        "all_binary_words": 1024,
+        "fiberwise_independent_center_joint_prefixes": 11264,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 10,
+        "one_particle_prefixes": 11
+      },
+      {
+        "all_binary_words": 2048,
+        "fiberwise_independent_center_joint_prefixes": 24576,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 11,
+        "one_particle_prefixes": 12
+      },
+      {
+        "all_binary_words": 4096,
+        "fiberwise_independent_center_joint_prefixes": 53248,
+        "fixed_pair_joint_prefixes": 1,
+        "n": 12,
+        "one_particle_prefixes": 13
+      }
+    ]
+  },
+  "scope": "abstract symbolic-dynamics counterexamples to a logical inference; no Rule 30/Q1 claim",
+  "source_sha256": {
+    "GENERALIZATION.json": "76017aa8d11c14623c1c0010a405d062cc36f6535f77879c3bed4e9ce74e3e21",
+    "GENERALIZATION.md": "8aa1252e1fae1fbf717c940a44e1974cdd9410f31bcc27b71012cdf0ff37b639"
+  }
+}

@@ -1,0 +1,22 @@
+Two-sided rogue: all 240 seam instances passed; E3 contradiction verified
+t:       [-2, -1, 0, 1, 2, 3, 4]
+c:       [0, 0, 0, 1, 1, 1, 1]
+W1:      [1, 1, 0, 0, 0, 0, 0]
+E1:      [1, 1, 1, 1, 0, 0, 0]
+E2:      [0, 0, 0, 0, 1, 1, 1]
+E3:      [1, 1, 1, 0, 0, 0, 0]
+Gap c=W1=0010000: 16 projected auxiliaries, 3 strong/local, 0 realizable
+T=7 E2-local projected failures: 16 ; with a Laws-1/2 auxiliary: 8
+T=2 rogue c,W1,E1,E2: ((0, 0), (0, 1), (0, 1), (1, 0))
+T=2 rogue satisfies both displayed seams but is unrealizable
+T=1: abstract=16, E2-local=16, realizable=16
+T=2: abstract=64, E2-local=48, realizable=48
+T=3: abstract=256, E2-local=144, realizable=128
+  E2-local but unrealizable: ((0, 1, 1), (0, 0, 0), (1, 1, 0), (0, 0, 1))
+T=4: abstract=1024, E2-local=432, realizable=320
+  E2-local but unrealizable: ((0, 1, 1, 1), (0, 0, 0, 0), (1, 1, 0, 1), (0, 0, 0, 0))
+T=5: abstract=4096, E2-local=1296, realizable=800
+  E2-local but unrealizable: ((0, 0, 1, 1, 1), (0, 0, 0, 0, 0), (0, 1, 1, 0, 1), (1, 1, 0, 0, 0))
+T=6: abstract=16384, E2-local=3888, realizable=1984
+  E2-local but unrealizable: ((0, 0, 0, 1, 1, 1), (0, 0, 0, 0, 0, 0), (0, 0, 1, 1, 0, 1), (0, 1, 1, 0, 0, 0))
+8/8 one-column extension truth-table cases passed
