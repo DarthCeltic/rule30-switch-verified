@@ -6,6 +6,12 @@ automaton and its two neighbouring columns.
 **This package does not solve Wolfram's Rule 30 Problem 1.** The audit says so in
 its own bottom line, and so does every report in `reports/`. Read `AUDIT.md` first.
 
+## New companion proofs
+
+[**MathCase on GitHub**](https://github.com/DarthCeltic/MathCase) · [Project site](https://darthceltic.github.io/mathcase/) · [Rule30PrizeKit PR #910](https://github.com/WolframInstitute/Rule30PrizeKit/pull/910)
+
+[Read and replay six Lean 4.35.0 chapters](prizekit/README.md). Start with the seven-bit example that saves two extra white ticks, or the proof of exactly when a Rule 90 exterior first changes the Rule 30 center. These partial results use the Wolfram Institute kit. The original Mathlib audit below has its own verification instructions.
+
 ## What is in it
 
 - `AUDIT.md`: the audit of five claims, with the repairs each one needed.
